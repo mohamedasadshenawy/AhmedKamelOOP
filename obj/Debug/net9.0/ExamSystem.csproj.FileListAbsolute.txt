@@ -1,0 +1,14 @@
+D:\mycoding\ExamSystem\bin\Debug\net9.0\ExamSystem.exe
+D:\mycoding\ExamSystem\bin\Debug\net9.0\ExamSystem.deps.json
+D:\mycoding\ExamSystem\bin\Debug\net9.0\ExamSystem.runtimeconfig.json
+D:\mycoding\ExamSystem\bin\Debug\net9.0\ExamSystem.dll
+D:\mycoding\ExamSystem\bin\Debug\net9.0\ExamSystem.pdb
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.AssemblyInfoInputs.cache
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.AssemblyInfo.cs
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.csproj.CoreCompileInputs.cache
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.dll
+D:\mycoding\ExamSystem\obj\Debug\net9.0\refint\ExamSystem.dll
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.pdb
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ExamSystem.genruntimeconfig.cache
+D:\mycoding\ExamSystem\obj\Debug\net9.0\ref\ExamSystem.dll
